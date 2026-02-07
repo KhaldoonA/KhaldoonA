@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey, I'm Khaldoon 👋
 
-<!--
-**KhaldoonA/KhaldoonA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst | CS & Data Science Background | Building Cool Stuff**
 
-Here are some ideas to get you started:
+I'm a data analyst with a computer science degree and a master's in data science. I like solving problems with code and turning data into something useful.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+- **Languages:** Python, SQL, Ruby, JavaScript, HTML/CSS
+- **Tools:** Google Sheets, Postman, Jira, Git
+- **Interests:** Web development, automation, data analysis, web scraping
+
+## What I'm up to
+- 🔨 Building web apps and business websites
+- 🐍 Sharpening my Python and automation skills
+- 📊 Turning messy data into clear insights
+
+## Let's connect
+- [LinkedIn]www.linkedin.com/in/khaldoon-abourahma-m-s-14b97a324
+
