@@ -1,18 +1,28 @@
-# Hey, I'm Khaldoon 👋
+Hey, I’m Khaldoon 👋  
+Builder of Revenue Intelligence Tools for Home Service Businesses
 
-**Data Analyst | CS & Data Science Background | Building Cool Stuff**
+I design and build automation systems that help HVAC, plumbing, and roofing companies understand where revenue is leaking — especially from missed calls and inefficient ad spend.
 
-I'm a data analyst with a computer science degree and a master's in data science. I like solving problems with code and turning data into something useful.
+What I Focus On
+- Multi-source revenue tracking (Ads + Calls + CRM)
+- Cost-per-lead and cost-per-booked-job monitoring
+- Missed call revenue estimation
+- Automated weekly performance reporting
+- API integrations and backend data pipelines
 
-## What I work with
-- **Languages:** Python, SQL, Ruby, JavaScript, HTML/CSS
-- **Tools:** Google Sheets, Postman, Jira, Git
-- **Interests:** Web development, automation, data analysis, web scraping
+Currently Building
+Revenue Leakage Monitor for Home Service Businesses  
+A lightweight system that tracks ad spend, call performance, and estimated lost revenue — and sends actionable alerts.
 
-## What I'm up to
-- 🔨 Building web apps and business websites
-- 🐍 Sharpening my Python and automation skills
-- 📊 Turning messy data into clear insights
+Tech Stack
+Python (FastAPI, Pandas)
+PostgreSQL
+API integrations (Google Ads, call tracking)
+Lightweight frontend
+
+My Goal
+Build scalable, data-driven tools that help local businesses make smarter revenue decisions.
+
 
 ## Let's connect
 - [LinkedIn]www.linkedin.com/in/khaldoon-abourahma-m-s-14b97a324
